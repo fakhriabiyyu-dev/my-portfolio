@@ -1,0 +1,17 @@
+# Folder dependencies (sangat besar, jangan diunggah)
+node_modules/
+
+# Berkas sensitif (API key, token, dll)
+.env
+.env.local
+.env.*.local
+
+# Hasil build produksi
+dist/
+dist-zip/
+
+# Log dan cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
